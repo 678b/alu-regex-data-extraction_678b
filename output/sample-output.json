@@ -1,0 +1,39 @@
+{
+    "emails": [
+        "mugisha2026@alumni.alueducation.com",
+        "student.help@si.alueducation.com",
+        "support@company.org",
+        "brian.hirwa@alueducation.com",
+        "marketing-team@gmail.com"
+    ],
+    "alu_official_emails": [
+        "brian.hirwa@alueducation.com"
+    ],
+    "alu_alumni_emails": [
+        "mugisha2026@alumni.alueducation.com"
+    ],
+    "alu_si_emails": [
+        "student.help@si.alueducation.com"
+    ],
+    "urls": [
+        "www.malicious-site",
+        "https://www.alueducation.com",
+        "http://company.org"
+    ],
+    "phone_numbers": [
+        "+250 788 289 550",
+        "(202) 555-0342"
+    ],
+    "credit_cards_masked": [
+        "**** **** **** 0004",
+        "**** **** **** 1111",
+        "**** **** **** 0000"
+    ],
+    "unsafe_content_detected": [
+        "<script>",
+        "<script>",
+        "DROP TABLE",
+        "DELETE FROM",
+        "javascript:"
+    ]
+}

@@ -1,0 +1,36 @@
+Hello team,
+
+Please contact brian.hirwa@alueducation.com for admissions support.
+
+Our alumni coordinator can also be reached at mugisha2026@alumni.alueducation.com.
+
+For SI matters, email student.help@si.alueducation.com.
+
+External contacts:
+support@company.org
+marketing-team@gmail.com
+fake@@gmail..com
+admin<script>@evil.com
+
+Customer payment details:
+Visa: 4111 1111 1111 1111
+Mastercard: 5500-0000-0000-0004
+Invalid card: 1234 5678 9999 0000
+
+Websites:
+https://www.alueducation.com
+http://company.org
+www.malicious-site
+javascript:alert('hack')
+
+Phone numbers:
++250 788 289 550
+(202) 555-0342
+87562
+
+Potential attack attempts:
+DROP TABLE users;
+<script>alert('hacked')</script>
+'; DELETE FROM accounts; --
+
+Thank you.
